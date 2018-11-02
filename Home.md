@@ -1,6 +1,7 @@
 Welcome to the ece411 wiki!
 To be done:
-PCB Design
+
+**PCB Design**
 * work on layout
 * * try to make dimensions fit into a pre-built case for simplification 
 * find a voltage regulator
@@ -8,7 +9,8 @@ PCB Design
 * TBD create leads for analog input for joystick 
 * find correct packages for LED's, resistors, and capacitors 
 * verify power supply 
-MCU
+
+**MCU**
 * create a guide for installing arduino bootloader in Atmega32u4 
 * create a guide for using Arduino Uno as ISP programmer for installing bootloaders
 * check how to switch fuses to use external oscillator rather than internal 
@@ -17,7 +19,8 @@ MCU
 1. Buttons 
 2. LED's (mostly there for debugging)
 3. PWM is sending correct signal to servos 
-Overall Design
+
+**Overall Design**
 * research/assemble good pan/tilt mounts 
 ** maybe find 3d printing sources since 3d printers are down in EPL
 * housing for wires to servos 
