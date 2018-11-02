@@ -3,7 +3,7 @@ To be done:
 
 **PCB Design**
 * work on layout
-* * try to make dimensions fit into a pre-built case for simplification 
+  * try to make dimensions fit into a pre-built case for simplification 
 * find a voltage regulator
 * find the 16 MHz oscillator
 * TBD create leads for analog input for joystick 
@@ -22,6 +22,6 @@ To be done:
 
 **Overall Design**
 * research/assemble good pan/tilt mounts 
-** maybe find 3d printing sources since 3d printers are down in EPL
+  * maybe find 3d printing sources since 3d printers are down in EPL
 * housing for wires to servos 
 * housing for wires to buttons 
