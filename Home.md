@@ -4,6 +4,7 @@ To be done:
 **PCB Design**
 * work on layout
   * try to make dimensions fit into a pre-built case for simplification 
+* Add test points to at least the PWM pins
 * ~~find a voltage regulator~~
 * ~~find the 16 MHz oscillator~~
 * TBD create leads for analog input for joystick 
