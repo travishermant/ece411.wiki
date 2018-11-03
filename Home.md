@@ -11,8 +11,8 @@ To be done:
 * ~~find correct packages for LED's, resistors, and capacitors~~ 
 * verify power supply 
 * ~~Make Crystal (Xtal) component library file~~
-* Make 5V 3A Regulator Library file
-* Make 5V 0.5A Regulator Library file
+* ~~Make 5V 3A Regulator Library file~~
+* ~~Make 5V 0.5A Regulator Library file~~
 * Make push button library file
 
 **MCU**
