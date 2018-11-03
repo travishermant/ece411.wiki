@@ -4,10 +4,10 @@ To be done:
 **PCB Design**
 * work on layout
   * try to make dimensions fit into a pre-built case for simplification 
-* find a voltage regulator
-* find the 16 MHz oscillator
+* ~~find a voltage regulator~~
+* ~~find the 16 MHz oscillator~~
 * TBD create leads for analog input for joystick 
-* find correct packages for LED's, resistors, and capacitors 
+* ~~find correct packages for LED's, resistors, and capacitors~~ 
 * verify power supply 
 
 **MCU**
