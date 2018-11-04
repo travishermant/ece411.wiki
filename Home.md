@@ -15,7 +15,7 @@ To be done:
 * ~~Get USB Micro Type B footprint~~
 * ~~Make push button library file~~
 * Add necessary zero ohm resistors...
-* ADD Test Points! At least PWM Pins!
+* ~~ADD Test Points! At least PWM Pins!~~
 
 **MCU**
 * create a guide for installing arduino bootloader in Atmega32u4 
