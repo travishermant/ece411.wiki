@@ -13,6 +13,7 @@ To be done:
 * ~~Make Crystal (Xtal) component library file~~
 * ~~Make 5V 3A Regulator Library file~~
 * ~~Make 5V 0.5A Regulator Library file~~
+* ~~Get USB Micro Type B footprint~~
 * Make push button library file
 * Add necessary zero ohm resistors...
 
