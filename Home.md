@@ -4,7 +4,6 @@ To be done:
 **PCB Design**
 * work on layout
   * try to make dimensions fit into a pre-built case for simplification 
-* Add test points to at least the PWM pins
 * ~~find a voltage regulator~~
 * ~~find the 16 MHz oscillator~~
 * TBD create leads for analog input for joystick 
@@ -14,8 +13,9 @@ To be done:
 * ~~Make 5V 3A Regulator Library file~~
 * ~~Make 5V 0.5A Regulator Library file~~
 * ~~Get USB Micro Type B footprint~~
-* Make push button library file
+* ~~Make push button library file~~
 * Add necessary zero ohm resistors...
+* ADD Test Points! At least PWM Pins!
 
 **MCU**
 * create a guide for installing arduino bootloader in Atmega32u4 
