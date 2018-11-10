@@ -19,6 +19,7 @@ To be done:
 * Check silkscreen for improvements
 * ~~Ensure double-sided GND Plane~~
 * ~~ADD STITCHING VIAS!~~
+* ~~Changed BOTH GND plane widths to 10 mils, so gaps will be larger than minimum trace width~~
 
 **MCU**
 * create a guide for installing arduino bootloader in Atmega32u4 
