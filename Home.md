@@ -14,8 +14,11 @@ To be done:
 * ~~Make 5V 0.5A Regulator Library file~~
 * ~~Get USB Micro Type B footprint~~
 * ~~Make push button library file~~
-* Add necessary zero ohm resistors...
 * ~~ADD Test Points! At least PWM Pins!~~
+* Add necessary zero ohm resistors...
+* Check silkscreen for improvements
+* Ensure double-sided GND Plane
+* ADD STITCHING VIAS!
 
 **MCU**
 * create a guide for installing arduino bootloader in Atmega32u4 
