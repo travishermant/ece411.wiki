@@ -17,8 +17,8 @@ To be done:
 * ~~ADD Test Points! At least PWM Pins!~~
 * Add necessary zero ohm resistors...
 * Check silkscreen for improvements
-* Ensure double-sided GND Plane
-* ADD STITCHING VIAS!
+* ~~Ensure double-sided GND Plane~~
+* ~~ADD STITCHING VIAS!~~
 
 **MCU**
 * create a guide for installing arduino bootloader in Atmega32u4 
