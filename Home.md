@@ -24,8 +24,8 @@ To be done:
 **MCU**
 * create a guide for installing arduino bootloader in Atmega32u4 
 * create a guide for using Arduino Uno as ISP programmer for installing bootloaders
-* check how to switch fuses to use external oscillator rather than internal 
-* create a guide for connecting arduino IDE correctly to atmega32u4 
+* check how to switch fuses to use external oscillator rather than internal -Assigned to Abdullah
+* create a guide for connecting arduino IDE correctly to atmega32u4 -Assigned to Abdullah
 * testing and debugging
 1. Buttons 
 2. LED's (mostly there for debugging)
